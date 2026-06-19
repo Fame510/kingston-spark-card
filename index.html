@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kingston Spark Card - The Credit Card Built for PG&E Union Workers</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #003366 0%, #004080 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: #FFD700;
+            color: #003366;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #FFD700;
+            color: #003366;
+            padding: 18px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-top: 30px;
+            transition: transform 0.2s;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+        }
+
+        .benefits {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .benefits h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #003366;
+        }
+
+        .benefit-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #003366;
+        }
+
+        .benefit-card p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        .how-it-works {
+            background: #f8f9fa;
+            padding: 80px 20px;
+        }
+
+        .how-it-works h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #003366;
+        }
+
+        .steps {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .step-number {
+            background: #003366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-right: 30px;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #003366;
+        }
+
+        .step-content p {
+            color: #666;
+        }
+
+        .perks {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .perks h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: #003366;
+        }
+
+        .perks p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+
+        .signup-section {
+            background: linear-gradient(135deg, #003366 0%, #004080 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .signup-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .signup-section p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .signup-form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .signup-form input {
+            width: 100%;
+            padding: 18px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+        }
+
+        .signup-form button {
+            background: #FFD700;
+            color: #003366;
+            padding: 18px 50px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s;
+            width: 100%;
+        }
+
+        .signup-form button:hover {
+            transform: scale(1.05);
+        }
+
+        .footer {
+            background: #002244;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer p {
+            opacity: 0.8;
+            margin-bottom: 10px;
+        }
+
+        .success-message {
+            display: none;
+            background: #28a745;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .step {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .step-number {
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <h1>Kingston Spark Card</h1>
+        <p class="subtitle">The Credit Card Built for PG&E Union Workers</p>
+        <div class="badges">
+            <div class="badge">ZERO FEES</div>
+            <div class="badge">2X YOUR INCOME</div>
+            <div class="badge">BUILD YOUR CREDIT</div>
+        </div>
+        <a href="#signup" class="cta-button">Apply for Beta Access</a>
+    </section>
+
+    <section class="benefits">
+        <h2>Why Union Workers Choose Kingston Spark</h2>
+        <div class="benefit-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">💰</div>
+                <h3>Zero Fees. Forever.</h3>
+                <p>No annual fees. No late fees. No interest charges. No hidden costs. Keep more of your hard-earned money.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">📈</div>
+                <h3>2X Your Income in Credit</h3>
+                <p>Get a credit limit up to 2x your monthly income. Earn $8,500/month? Get a $17,000 credit limit. Simple.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">✅</div>
+                <h3>Build Your Credit Score</h3>
+                <p>We report to all 3 credit bureaus every month. Watch your FICO score grow with perfect payment history.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🚫</div>
+                <h3>No FICO Required</h3>
+                <p>We underwrite based on your employment and direct deposit, not an outdated credit score. Real underwriting for real workers.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🎁</div>
+                <h3>Union Member Perks</h3>
+                <p>Exclusive discounts on tools, gear, travel, and local services. Built for the lifestyle of a PG&E worker.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🔒</div>
+                <h3>Automatic Payments</h3>
+                <p>Your balance is paid automatically when your paycheck hits. Never miss a payment. Never stress about bills.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Apply in 5 Minutes</h3>
+                    <p>Verify your PG&E employment and route your direct deposit to your Kingston Spark account.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Get Approved Instantly</h3>
+                    <p>No hard credit pull. No waiting. If you've got 6 months of employment, you're approved.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Start Spending</h3>
+                    <p>Use your card anywhere. Get 75% of your income as your starting limit. After 90 days, it doubles to 2X.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h3>Auto-Pay from Paycheck</h3>
+                    <p>When your direct deposit hits, we automatically pay your balance. You never see a bill. It just works.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">5</div>
+                <div class="step-content">
+                    <h3>Watch Your Credit Grow</h3>
+                    <p>We report your perfect payment history to all 3 bureaus. Your FICO score goes up every month.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="perks">
+        <h2>Union Member Perks Marketplace</h2>
+        <p>Exclusive discounts on the things you actually need: tools, truck rentals, gear, travel, and local services. Built by union workers, for union workers.</p>
+        <div class="benefit-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">🔧</div>
+                <h3>Tools & Equipment</h3>
+                <p>10-20% off at partner hardware stores and equipment suppliers.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">🚚</div>
+                <h3>Truck & Van Rentals</h3>
+                <p>Discounted rates for work trucks and utility vehicles.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">✈️</div>
+                <h3>Travel & Downtime</h3>
+                <p>Special rates on hotels, flights, and vacation packages for when you're off the clock.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="signup-section" id="signup">
+        <h2>Ready to Join the Beta?</h2>
+        <p>We're launching with 50 PG&E union workers in Stockton. Be one of the first to get the Kingston Spark Card.</p>
+        
+        <form class="signup-form" action="https://formspree.io/f/xanypoqk" method="POST">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            <input type="text" name="employee_id" placeholder="PG&E Employee ID (Optional)">
+            <input type="hidden" name="source" value="Beta_Waitlist_Stockton">
+            <input type="hidden" name="_next" value="thanks.html">
+            <button type="submit">Apply for Beta Access</button>
+        </form>
+
+        <div class="success-message" id="success">
+            ✅ Application received! We'll contact you within 24 hours.
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p><strong>Kingston Spark Card</strong></p>
+        <p>Built for PG&E Union Workers by Union Workers</p>
+        <p>© 2026 Kingston Spark. All rights reserved.</p>
+        <p style="margin-top: 20px; font-size: 0.9rem;">This is a beta program. Full terms and conditions apply.</p>
+    </footer>
+</body>
+</html>
